@@ -49,3 +49,21 @@ tmp/
 /MEMORY.md
 CLAWLITE_PROJECT_SUMMARY.md
 SYNC_REPORT.md
+
+# --- user-data guard (Volmarr ecosystem law, 2026-11-26: user data is never committed) ---
+*.p12
+*.pfx
+credentials.json
+credentials.*
+*secret*
+*.token
+intake.token
+.vault_key
+vault.json.enc
+vault_meta.json
+.kista/
+chat-logs/
+chat_logs/
+transcripts/
+sessions/
+saves/
